@@ -1,0 +1,19 @@
+{
+    "name": "pasha/lab4",
+    "description": "lab4",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Pasha\\Lab4\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Niko-l",
+            "email": "mr_frost_mkg@ukr.net"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
